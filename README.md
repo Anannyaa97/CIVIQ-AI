@@ -6,6 +6,7 @@
 Built for **PromptWars x Vantix AI**.
 
 **Live demo:** https://civiq-ai-ucmcvrs6ddciszvfmkwrgw.streamlit.app
+
 **Code:** https://github.com/Anannyaa97/CIVIQ-AI
 
 > Hackathon prototype. It is not connected to any government complaint system, and all sample data is fictional. In immediate danger, contact your local emergency services.
