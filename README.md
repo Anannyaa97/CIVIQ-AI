@@ -4,13 +4,7 @@
 
 # Smarter Cities. Stronger Communities.
 
-<<<<<<< HEAD
-**Live demo:** https://civiq-ai-ucmcvrs6ddciszvfmkwrgw.streamlit.app
-
-**Code:** https://github.com/Anannyaa97/CIVIQ-AI
-=======
 ### Civic Intelligence Platform
->>>>>>> 19bb0d5 (Improve README heading)
 
 *Turning civic concerns into intelligent action.*
 
