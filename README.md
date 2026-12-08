@@ -1,15 +1,34 @@
-# CIVIQ AI
+<div align="center">
 
-**Smarter Cities. Stronger Communities.**
-*Civic Intelligence Platform. Turning civic concerns into intelligent action.*
+<img src="assets/logo.svg" alt="CIVIQ AI logo" width="320">
 
-Built for **PromptWars x Vantix AI**.
+# Smarter Cities. Stronger Communities.
 
+<<<<<<< HEAD
 **Live demo:** https://civiq-ai-ucmcvrs6ddciszvfmkwrgw.streamlit.app
 
 **Code:** https://github.com/Anannyaa97/CIVIQ-AI
+=======
+### Civic Intelligence Platform
+>>>>>>> 19bb0d5 (Improve README heading)
 
-> Hackathon prototype. It is not connected to any government complaint system, and all sample data is fictional. In immediate danger, contact your local emergency services.
+*Turning civic concerns into intelligent action.*
+
+<br>
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-14B8A6?style=for-the-badge)](https://civiq-ai-ucmcvrs6ddciszvfmkwrgw.streamlit.app)
+[![Source Code](https://img.shields.io/badge/Source-GitHub-0E2233?style=for-the-badge&logo=github)](https://github.com/Anannyaa97/CIVIQ-AI)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Built for PromptWars x Vantix AI**
+
+</div>
+
+> **Hackathon prototype.** It is not connected to any government complaint system, and all sample data is fictional. In immediate danger, contact your local emergency services.
 
 ---
 
